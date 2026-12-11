@@ -1,0 +1,47 @@
+
+/* =========================================
+   Kinexa - ClientSphere
+   Main Application Styles
+   ========================================= */
+
+.App {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Main page layout */
+main.container {
+    max-width: 1200px;
+}
+
+/* Smooth transitions for interactive elements */
+.btn,
+.form-control,
+.form-select,
+.card {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Accessible keyboard focus */
+.btn:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible,
+.nav-link:focus-visible {
+    outline: 2px solid #0d6efd;
+    outline-offset: 2px;
+}
+
+/* Customer table */
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+/* Prevent long email addresses from breaking layouts */
+.table td {
+    overflow-wrap: anywhere;
+}
+
+/* Keep alerts readable */
+.alert {
+    overflow-wrap: anywhere;
+}
